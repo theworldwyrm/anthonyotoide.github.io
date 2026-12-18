@@ -189,9 +189,11 @@ Assisted a Master’s student with hands-on research experiments in precision ag
 • Conducted temperature testing of sensors to assess performance in cold environments.<br/>
 • Learned and applied new software tools for real-time operating system scheduling (FreeRTOS).<br/>
 • Delivered a presentation on a literature review related to optical sensing technologies in agriculture.<br/>
-• Attended technical workshops led by graduate students to deepen understanding of research methodologies and sensor systems.</p>
-              <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-4">
-                <img src="src/intern-drone-1.jpg" alt="Drone field survey, view from the controller" loading="lazy" className="w-full h-40 object-cover rounded-lg border border-gray-200"></img>
+• Attended technical workshops led by graduate students to deepen understanding of research methodologies and sensor systems.<br/>
+• Designed and tested a low-cost weather station (under $50 CAD) with an ESP32 and BME280 / DHT20 sensors, verified outdoors, at room temperature and in a cold lab, and presented it as a research poster, "Design and Test of a Low-Cost Weather Station", with the Centre for Earth Observation Science (supervisor: Dustin Isleifson).</p>
+              <div className="grid grid-cols-2 md:grid-cols-3 gap-4 mt-4">
+                <img src="src/intern-poster-presentation.jpg" alt="Presenting the low-cost weather station research poster" loading="lazy" className="col-span-2 w-full h-80 object-cover rounded-lg border border-gray-200"></img>
+                <img src="src/intern-drone-1.jpg" alt="Drone field survey, view from the controller" loading="lazy" className="col-span-2 md:col-span-1 w-full h-40 md:h-80 object-cover rounded-lg border border-gray-200"></img>
                 <img src="src/intern-drone-2.jpg" alt="Flying the survey drone with the research team" loading="lazy" className="w-full h-40 object-cover rounded-lg border border-gray-200"></img>
                 <img src="src/intern-weather-station.jpg" alt="Weather station setup in the field" loading="lazy" className="w-full h-40 object-cover rounded-lg border border-gray-200"></img>
                 <img src="src/intern-sensor-board.jpg" alt="Wiring a microcontroller sensor board" loading="lazy" className="w-full h-40 object-cover rounded-lg border border-gray-200"></img>
