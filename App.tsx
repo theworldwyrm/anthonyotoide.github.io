@@ -72,6 +72,30 @@ className="flex items-center gap-2 px-4 py-2 border border-gray-300 rounded-lg t
           <h2 className="text-4xl font-bold text-gray-900 mb-8">Personal Projects</h2>
           <div className="space-y-6">
             <div className="border-l-4 border-gray-300 pl-6 py-4">
+              <div className="flex justify-between items-start mb-2">
+                <h3 className="text-xl font-semibold text-gray-800">SAR Data Processing in SNAP</h3>
+                <span className="text-sm text-gray-500">2026 · In progress</span>
+              </div>
+              <p className="text-gray-600 mb-2">
+                This year's team project: processing Synthetic Aperture Radar (SAR) satellite imagery in ESA's SNAP toolbox
+                to prepare data for training a model. I presented our SNAP processing workflow to the group.
+                Model training continues over the winter break, and results will be added here.
+              </p>
+              <p className="text-sm text-gray-500 mb-4">Remote Sensing • SAR • ESA SNAP • Machine Learning • Team Research</p>
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <video
+                  src="src/sar-presentation.mp4"
+                  poster="src/sar-presentation-poster.jpg"
+                  controls
+                  playsInline
+                  preload="metadata"
+                  className="w-full h-48 object-cover rounded-lg border border-gray-200 bg-black"
+                ></video>
+                <img src="src/sar-team-1.jpg" alt="Project team group photo" loading="lazy" className="w-full h-48 object-cover rounded-lg border border-gray-200"></img>
+                <img src="src/sar-team-2.jpg" alt="Project team group photo" loading="lazy" className="w-full h-48 object-cover rounded-lg border border-gray-200"></img>
+              </div>
+            </div>
+            <div className="border-l-4 border-gray-300 pl-6 py-4">
               <h3 className="text-xl font-semibold text-gray-800 mb-2">Chess Engine</h3>
               <p className="text-gray-600 mb-2">A full working and functional chess engine with move validation and game state management</p>
               <p className="text-sm text-gray-500">Pygame • Chess • Tkinter • Python</p>
@@ -163,8 +187,14 @@ Assisted a Master’s student with hands-on research experiments in precision ag
 • Operated advanced equipment including Ground Penetrating Radar (GPR) and contributed to the construction of a weather station.<br/>
 • Conducted temperature testing of sensors to assess performance in cold environments.<br/>
 • Learned and applied new software tools for real-time operating system scheduling (FreeRTOS).<br/>
-• Delivered a presentation on a literature review related to optical sensing technologies in agriculture.
+• Delivered a presentation on a literature review related to optical sensing technologies in agriculture.<br/>
 • Attended technical workshops led by graduate students to deepen understanding of research methodologies and sensor systems.</p>
+              <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-4">
+                <img src="src/intern-drone-1.jpg" alt="Drone field survey, view from the controller" loading="lazy" className="w-full h-40 object-cover rounded-lg border border-gray-200"></img>
+                <img src="src/intern-drone-2.jpg" alt="Flying the survey drone with the research team" loading="lazy" className="w-full h-40 object-cover rounded-lg border border-gray-200"></img>
+                <img src="src/intern-weather-station.jpg" alt="Weather station setup in the field" loading="lazy" className="w-full h-40 object-cover rounded-lg border border-gray-200"></img>
+                <img src="src/intern-sensor-board.jpg" alt="Wiring a microcontroller sensor board" loading="lazy" className="w-full h-40 object-cover rounded-lg border border-gray-200"></img>
+              </div>
             </div>
             <div className="border-l-4 border-gray-300 pl-6 py-4">
               <div className="flex justify-between items-start mb-2">
