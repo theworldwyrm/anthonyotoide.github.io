@@ -82,7 +82,7 @@ className="flex items-center gap-2 px-4 py-2 border border-gray-300 rounded-lg t
                 Model training continues over the winter break, and results will be added here.
               </p>
               <p className="text-sm text-gray-500 mb-4">Remote Sensing • SAR • ESA SNAP • Machine Learning • Team Research</p>
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4">
                 <video
                   src="src/sar-presentation.mp4"
                   poster="src/sar-presentation-poster.jpg"
@@ -91,6 +91,7 @@ className="flex items-center gap-2 px-4 py-2 border border-gray-300 rounded-lg t
                   preload="metadata"
                   className="w-full h-48 object-cover rounded-lg border border-gray-200 bg-black"
                 ></video>
+                <img src="src/sar-snap-patch.png" alt="Processed SAR image patch from SNAP" title="Sample processed SAR image patch from SNAP" loading="lazy" className="w-full h-48 object-cover rounded-lg border border-gray-200"></img>
                 <img src="src/sar-team-1.jpg" alt="Project team group photo" loading="lazy" className="w-full h-48 object-cover rounded-lg border border-gray-200"></img>
                 <img src="src/sar-team-2.jpg" alt="Project team group photo" loading="lazy" className="w-full h-48 object-cover rounded-lg border border-gray-200"></img>
               </div>
